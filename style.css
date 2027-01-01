@@ -1,0 +1,104 @@
+
+/* 整个网页的背景和字体 */
+body {
+    font-family: Arial, "Microsoft YaHei", sans-serif;
+    background-color: #f0f4fa;
+    margin: 0;
+    padding: 40px 15px;
+}
+
+/* 待办事项主面板 */
+.container {
+    max-width: 500px;
+    margin: auto;
+    background: white;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+}
+
+/* 标题样式 */
+h1 {
+    color: #1e293b;
+    margin-top: 0;
+}
+
+/* 普通文字 */
+p {
+    color: #64748b;
+}
+
+/* 输入区域 */
+.input-area {
+    display: flex;
+    gap: 10px;
+    margin: 25px 0;
+}
+
+/* 输入框 */
+#taskInput {
+    flex: 1;
+    min-width: 0;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+/* 按钮 */
+button {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* 鼠标悬停效果 */
+button:hover {
+    background-color: #1d4ed8;
+}
+
+/* 任务列表 */
+#taskList {
+    list-style: none;
+    padding: 0;
+}
+
+/* 单条任务 */
+#taskList li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 15px 0;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+/* 任务文字 */
+#taskList li span {
+    flex: 1;
+    overflow-wrap: anywhere;
+}
+
+/* 已完成任务 */
+.completed {
+    text-decoration: line-through;
+    color: #94a3b8;
+}
+
+/* 删除按钮 */
+.delete-btn {
+    background-color: #ef4444;
+    padding: 8px 12px;
+}
+
+.delete-btn:hover {
+    background-color: #dc2626;
+}
+
+/* 任务数量统计 */
+#taskCount {
+    font-size: 14px;
+    text-align: center;
+}
