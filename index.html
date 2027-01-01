@@ -3,14 +3,24 @@
 <html lang="zh-CN">
 <head>
     <meta charset="UTF-8">
-    <title>我的第一个网站</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的待办事项</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1>你好，世界！</h1>
-    <p>这是我的第一个 GitHub 项目。</p>
-    <p>我正在学习编程！</p>
-    <button onclick="alert('恭喜你，代码运行成功！')">
-        点击我
-    </button>
+    <div class="container">
+        <h1>我的待办事项</h1>
+        <p>记录每一件需要完成的小事</p>
+
+        <div class="input-area">
+            <input id="taskInput" placeholder="请输入待办事项">
+            <button id="addButton">添加</button>
+        </div>
+
+        <ul id="taskList"></ul>
+        <p id="taskCount"></p>
+    </div>
+
+    <script src="script.js"></script>
 </body>
 </html>
